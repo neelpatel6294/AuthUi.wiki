@@ -1,12 +1,13 @@
  POLLING APPLICATION 
-   VRAJ SONI: Testing and Reporting			
- 	ASHLESHA DESHMUKH: Info. Gathering and Documentation
- 	RAJ PATEL: Management and Development			
-   NEELKUMAR PATEL: Developer
+  
+ VRAJ SONI: Testing and Reporting			
+ ASHLESHA DESHMUKH: Info. Gathering and Documentation
+ RAJ PATEL: Management and Development			
+ NEELKUMAR PATEL: Developer
 
  I. INTRODUCTION
 
-Since beginning of the human kind people always select particular thing by getting opinion from others. Even the top companies have to maintain customer satisfaction and have to consider customer opinions and reviews to develop new and better products. Public and users thinking towards and place, product or other things matters most in this competitive and always changing world. Knowing that how smartphone’s and internet has change the way people communicate to each other, we can take advantage of this technology to develop the new of interaction between people to share their experience and opinions by participating in surveys and polls.
+Since the beginning of the human kind people always select particular thing by getting the opinion from others. Even the top companies have to maintain customer satisfaction and have to consider customer opinions and reviews to develop new and better products. Public and users thinking towards and place, product or other things matters most in this competitive and always changing world. Knowing that how smartphone’s and the internet has change the way people communicate to each other, we can take advantage of this technology to develop the new of interaction between people to share their experience and opinions by participating in surveys and polls.
 Over a time, how people use to share their experience and opinions about everything is changing. From blogs to vlogs, from comments to reviews but there is no proper way where people can come across to ask, to give, to study surveys or polls about anything. Therefore, to overcome this problem we are developing a mobile application, which allows user to create private or group polling/survey, which helps user to make decide and get opinions from public. It is an intuitive app used for creating and developing better society by users rating and reviews about social or private belongings and consumer products. In addition, our app can provide corporate and organization-based accounts that can be used for specific targeted public.	
 
 
