@@ -1,11 +1,10 @@
 # POLLING APPLICATION 
 
-
-![Raj](https://drive.google.com/drive/u/0/folders/1u0LNVEFUK2wIIg1UloPh1ThOnzZyIm5n)
-
-![Neel](https://drive.google.com/drive/u/0/folders/1u0LNVEFUK2wIIg1UloPh1ThOnzZyIm5n)
-![Vraj](https://drive.google.com/drive/u/0/folders/1u0LNVEFUK2wIIg1UloPh1ThOnzZyIm5n)
-![Ashlesha](https://drive.google.com/drive/u/0/folders/1u0LNVEFUK2wIIg1UloPh1ThOnzZyIm5n)
+**TEAM**
+RAJ PATEL: Management and Development
+NEEL PATEL: Developer
+VRAJ SONI: Testing and Reporting
+ASHLESHA DESHMUKH: Info. Gathering and Documentation
 ** I. OVERVIEW **
 
 	App that helps the user get opinion for his particular subject/topic in organized way. 
