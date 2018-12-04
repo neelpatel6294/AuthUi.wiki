@@ -1,14 +1,7 @@
-POLLING APPLICATION 
+# POLLING APPLICATION 
 
 
-
-
-
-
-
-
-
- I. OVERVIEW 
+** I. OVERVIEW **
 
 	App that helps the user get opinion for his particular subject/topic in organized way. 
 
@@ -22,11 +15,11 @@ POLLING APPLICATION
 
 	User can see live results and can share results across the platform. User can terminate survey at any given time and obtain results. 
 
-II. IDEA
+**II. IDEA**
 
 	https://drive.google.com/file/d/1I-181S1qTZCJkhMuOrmOWfaMy_29CUon/view?usp=drivesdk
 
-III. ARCHITECTURE
+**III. ARCHITECTURE**
 
 
 This application will be developed using MVVM architecture. 
@@ -40,33 +33,57 @@ This application will be developed using MVVM architecture.
 How Does the app work?
 
 	Public Polling – User can create polling public.
-	Private Polling – User can create polling for particular group of users.	 
+
+	Private Polling – User can create polling for particular group of users.
+	 
 	Add Picture – User can also attach image while creating poll.
+
 	Chat – User can chat for particular poll.
+
 	Share – User can share their polling results to any social network e.g.: Facebook.
+
 	User can share his polling results to Everyone or can keep it personal. 
+
 	User can also specify timeline for survey/polling. 
+
 	User can attach picture or can search on web for comparison, can also have option for rating and comment section in survey. 
+
 	Corporates and Organizations accounts also can be provided for mass survey.
 
 
-SPRINT:
+**SPRINT:**
 
-SPRINT 1 Deliverables:
+**SPRINT 1 Deliverables:**
+
 	Firebase Google Sign
+
 	Able to fetch complete user data from google email
+
 	User can comment to other user post
+
 	User can also Like other user post
+
 	Testing on different version and devices
+
 	Performance update
 
-SPRINT 2 Deliverables:
+
+**SPRINT 2 Deliverables:**
+
 	User profile
+
 	Differentiate photos 
+
 	Follow and Following functions
 
-SPRINT 3 Deliverables:
+
+**SPRINT 3 Deliverables:**
+
 	Voting Function
+
 	Application Flow
+
 	Dialog Boxes
+
 	UI Improvement 
+# # # # 
