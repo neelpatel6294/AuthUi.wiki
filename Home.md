@@ -1,6 +1,11 @@
 # POLLING APPLICATION 
 
 
+![Raj](https://drive.google.com/drive/u/0/folders/1u0LNVEFUK2wIIg1UloPh1ThOnzZyIm5n)
+
+![Neel](https://drive.google.com/drive/u/0/folders/1u0LNVEFUK2wIIg1UloPh1ThOnzZyIm5n)
+![Vraj](https://drive.google.com/drive/u/0/folders/1u0LNVEFUK2wIIg1UloPh1ThOnzZyIm5n)
+![Ashlesha](https://drive.google.com/drive/u/0/folders/1u0LNVEFUK2wIIg1UloPh1ThOnzZyIm5n)
 ** I. OVERVIEW **
 
 	App that helps the user get opinion for his particular subject/topic in organized way. 
