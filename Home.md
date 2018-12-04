@@ -10,89 +10,89 @@ VRAJ SONI: Testing and Reporting
 
 ASHLESHA DESHMUKH: Info. Gathering and Documentation
 
-** I. OVERVIEW **
+**I. OVERVIEW**
 
-	App that helps the user get opinion for his particular subject/topic in organized way. 
+* 	App that helps the user get opinion for his particular subject/topic in organized way. 
 
-	App provides a login based on email or phone number. 
+* 	App provides a login based on email or phone number. 
 
-	User will land to home page, which will display news feeds and ongoing survey carrying out based on location and interest. 
+* 	User will land to home page, which will display news feeds and ongoing survey carrying out based on location and interest. 
 
-	User will have option to generate survey according to requirement i.e. voting/ rating/ survey/ like or dislike etc.
+* 	User will have option to generate survey according to requirement i.e. voting/ rating/ survey/ like or dislike etc.
 
-	 In addition, option for making survey public or privately will provided. 
+* 	 In addition, option for making survey public or privately will provided. 
 
-	User can see live results and can share results across the platform. User can terminate survey at any given time and obtain results. 
+* 	User can see live results and can share results across the platform. User can terminate survey at any given time and obtain results. 
 
 **II. IDEA**
 
-	https://drive.google.com/file/d/1I-181S1qTZCJkhMuOrmOWfaMy_29CUon/view?usp=drivesdk
+* 	https://drive.google.com/file/d/1I-181S1qTZCJkhMuOrmOWfaMy_29CUon/view?usp=drivesdk
 
 **III. ARCHITECTURE**
 
 
 This application will be developed using MVVM architecture. 
 
-	MVVM stands for Model-View-Viewmodel. 
+* 	MVVM stands for Model-View-Viewmodel. 
 
-	Model–view–viewmodel is a software architectural pattern. MVVM facilitates a separation of development of the graphical user interface – be it via a markup language or GUI code – from development of the business logic or back-end logic.
+* 	Model–view–viewmodel is a software architectural pattern. MVVM facilitates a separation of development of the graphical user interface – be it via a markup language or GUI code – from development of the business logic or back-end logic.
 
-	It allows application to becomes simpler, overall application reliability increases up to 10 times, application code becomes shorter and maintainable
+* 	It allows application to becomes simpler, overall application reliability increases up to 10 times, application code becomes shorter and maintainable
 
 How Does the app work?
 
-	Public Polling – User can create polling public.
+* 	Public Polling – User can create polling public.
 
-	Private Polling – User can create polling for particular group of users.
+* 	Private Polling – User can create polling for particular group of users.
 	 
-	Add Picture – User can also attach image while creating poll.
+* 	Add Picture – User can also attach image while creating poll.
 
-	Chat – User can chat for particular poll.
+* 	Chat – User can chat for particular poll.
 
-	Share – User can share their polling results to any social network e.g.: Facebook.
+* 	Share – User can share their polling results to any social network e.g.: Facebook.
 
-	User can share his polling results to Everyone or can keep it personal. 
+* 	User can share his polling results to Everyone or can keep it personal. 
 
-	User can also specify timeline for survey/polling. 
+* 	User can also specify timeline for survey/polling. 
 
-	User can attach picture or can search on web for comparison, can also have option for rating and comment section in survey. 
+* 	User can attach picture or can search on web for comparison, can also have option for rating and comment section in survey. 
 
-	Corporates and Organizations accounts also can be provided for mass survey.
+* 	Corporates and Organizations accounts also can be provided for mass survey.
 
 
 **SPRINT:**
 
 **SPRINT 1 Deliverables:**
 
-	Firebase Google Sign
+* 	Firebase Google Sign
 
-	Able to fetch complete user data from google email
+* 	Able to fetch complete user data from google email
 
-	User can comment to other user post
+* 	User can comment to other user post
 
-	User can also Like other user post
+* 	User can also Like other user post
 
-	Testing on different version and devices
+* 	Testing on different version and devices
 
-	Performance update
+* 	Performance update
 
 
 **SPRINT 2 Deliverables:**
 
-	User profile
+* 	User profile
 
-	Differentiate photos 
+* 	Differentiate photos 
 
-	Follow and Following functions
+* 	Follow and Following functions
 
 
 **SPRINT 3 Deliverables:**
 
-	Voting Function
+* 	Voting Function
 
-	Application Flow
+* 	Application Flow
 
-	Dialog Boxes
+* 	Dialog Boxes
 
-	UI Improvement 
+* 	UI Improvement 
 # # # # 
