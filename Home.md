@@ -8,13 +8,13 @@
 ![](https://github.com/neelpatel6294/AuthUi/blob/master/3.jpg)
 ![](https://github.com/neelpatel6294/AuthUi/blob/master/4.jpg)
 
-**1. RAJ PATEL**
+**1. RAJ PATEL: Management and Development**
 
-**2. NEEL PATEL**
+**2. NEEL PATEL: Developer**
 
-**3. VRAJ SONI**
+**3. VRAJ SONI: Testing and Reporting**
 
-**4. ASHLESHA DESHMUKH**
+**4. ASHLESHA DESHMUKH: Info. Gathering and Documentation**
 
 
 **I. OVERVIEW**
