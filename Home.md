@@ -36,6 +36,7 @@
 
 **III. ARCHITECTURE**
 
+![](https://github.com/neelpatel6294/AuthUi/blob/master/MVVM2.jpg)
 
 This application will be developed using MVVM architecture. 
 
