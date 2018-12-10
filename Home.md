@@ -1,7 +1,7 @@
 # POLLING APPLICATION 
 
 **TEAM**
-
+<img src="image" width="40%">
 ![](https://github.com/neelpatel6294/AuthUi/blob/master/1.jpg)
 ![](https://github.com/neelpatel6294/AuthUi/blob/master/2.jpg)
 ![](https://github.com/neelpatel6294/AuthUi/blob/master/IMG_3151.JPG)
