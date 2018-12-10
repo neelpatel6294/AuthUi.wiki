@@ -4,7 +4,6 @@
 
 ![](https://github.com/neelpatel6294/AuthUi/blob/master/1.jpg)
 ![](https://github.com/neelpatel6294/AuthUi/blob/master/2.jpg)
-
 ![](https://github.com/neelpatel6294/AuthUi/blob/master/3.jpg)
 ![](https://github.com/neelpatel6294/AuthUi/blob/master/4.jpg)
 
