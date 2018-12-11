@@ -1,11 +1,13 @@
 # POLLING APPLICATION 
 
-**TEAM**
-<img src="image" width="40%">
-![](https://github.com/neelpatel6294/AuthUi/blob/master/1.jpg)
-![](https://github.com/neelpatel6294/AuthUi/blob/master/2.jpg)
-![](https://github.com/neelpatel6294/AuthUi/blob/master/IMG_3151.JPG)
-![](https://github.com/neelpatel6294/AuthUi/blob/master/4.jpg)
+***TEAM***
+
+<img src="https://github.com/neelpatel6294/AuthUi/blob/master/1.jpg" width="20%">
+<img src="https://github.com/neelpatel6294/AuthUi/blob/master/2.jpg" width="20%">
+<br/>
+<img src="https://github.com/neelpatel6294/AuthUi/blob/master/IMG_3151.JPG" width="20%">
+<img src="https://github.com/neelpatel6294/AuthUi/blob/master/4.jpg" width="20%">
+
 
 **1. RAJ PATEL:** Management and Development
 
