@@ -71,7 +71,7 @@ How Does the app work?
 
 **SPRINT:**
 
-**SPRINT 1 Deliverables:**
+**SPRINT 1 Deliverables:** https://drive.google.com/open?id=1Zyq9oeF-DO0jKqrRseCm24Mf2c41WKiE
 
 * 	Firebase Google Sign
 
@@ -86,7 +86,7 @@ How Does the app work?
 * 	Performance update
 
 
-**SPRINT 2 Deliverables:**
+**SPRINT 2 Deliverables:** https://drive.google.com/open?id=1cHztQAklIXcliZWNgC_-t2rLEl6ZAk2O
 
 * 	User profile
 
@@ -95,7 +95,7 @@ How Does the app work?
 * 	Follow and Following functions
 
 
-**SPRINT 3 Deliverables:**
+**SPRINT 3 Deliverables:** https://drive.google.com/open?id=1TSEnAR5jqsRh-9Pl5cxpVIlyo7P9XpG4
 
 * 	Voting Function
 
