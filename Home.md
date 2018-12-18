@@ -77,10 +77,6 @@ How Does the app work?
 
 * 	Able to fetch complete user data from google email
 
-* 	User can comment to other user post
-
-* 	User can also Like other user post
-
 * 	Testing on different version and devices
 
 * 	Performance update
@@ -96,6 +92,10 @@ How Does the app work?
 
 
 **SPRINT 3 Deliverables:** [Presentation 3](https://drive.google.com/open?id=1TSEnAR5jqsRh-9Pl5cxpVIlyo7P9XpG4)
+
+* 	User can comment to other user post
+
+* 	User can also Like other user post
 
 * 	Voting Function
 
