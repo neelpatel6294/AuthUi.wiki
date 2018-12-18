@@ -79,7 +79,6 @@ How Does the app work?
 
 * 	Testing on different version and devices
 
-* 	Performance update
 
 
 **SPRINT 2 Deliverables:** [Presentation 2](https://drive.google.com/open?id=1cHztQAklIXcliZWNgC_-t2rLEl6ZAk2O)
@@ -104,4 +103,14 @@ How Does the app work?
 * 	Dialog Boxes
 
 * 	UI Improvement 
-# # # # 
+
+
+**SPRINT 4 Deliverables:** 
+
+* 	Performance update
+
+*      Bug fixes
+
+* 	Finalization and APK development
+
+* 	Testing
