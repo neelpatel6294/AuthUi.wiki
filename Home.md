@@ -119,4 +119,8 @@ How Does the app work?
 
 **Application APK:** (https://drive.google.com/open?id=1ICo9yjiZeJ_CoX7N55dELYgMsHSFm2NG)
 
+**User Manual:** (https://drive.google.com/open?id=1EoReBvUxYBGgzETu5yhnp9vLIsixhCAL)
+
+**Application Video:** (https://drive.google.com/open?id=10fU_cYCMgeBJmdTOYKVUVP6pM6ppzH24)
+
 
