@@ -32,9 +32,7 @@
 
 * 	User can see live results and can share results across the platform. User can terminate survey at any given time and obtain results. 
 
-**II. IDEA**
-
-* 	https://drive.google.com/file/d/1I-181S1qTZCJkhMuOrmOWfaMy_29CUon/view?usp=drivesdk
+**II. IDEA/ TECHNICAL PAPER: **(https://drive.google.com/open?id=10bjSFG4dgpBPiMpjCn2mZ3YIpuqB7MVC)
 
 **III. ARCHITECTURE**
 
