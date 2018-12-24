@@ -117,7 +117,7 @@ How Does the app work?
 
 **Burn Down Chart:** (https://drive.google.com/open?id=1ocMg68mLnzEc_3-vNOzqL_kE9n91d3sf)
 
-**Gantt Chart:** (https://drive.google.com/open?id=1EZKcOxL7-tls7HcCz4XtZ8elWeUxlhj3)
+**Gantt Chart: please open in microsoft excel** (https://drive.google.com/open?id=1EZKcOxL7-tls7HcCz4XtZ8elWeUxlhj3)
 
 **Application APK:** (https://drive.google.com/open?id=1ICo9yjiZeJ_CoX7N55dELYgMsHSFm2NG)
 
