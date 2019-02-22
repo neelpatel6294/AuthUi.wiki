@@ -2,11 +2,11 @@
 
 ***TEAM***
 
-<img src="https://github.com/neelpatel6294/AuthUi/blob/master/1.jpg" width="20%">
-<img src="https://github.com/neelpatel6294/AuthUi/blob/master/2.jpg" width="20%">
+<img src="https://github.com/neelpatel6294/AuthUi/blob/master/screenshots/1.jpg" width="20%">
+<img src="https://github.com/neelpatel6294/AuthUi/blob/master/screenshots/2.jpg" width="20%">
 <br/>
-<img src="https://github.com/neelpatel6294/AuthUi/blob/master/IMG_3151.JPG" width="20%">
-<img src="https://github.com/neelpatel6294/AuthUi/blob/master/4.jpg" width="20%">
+<img src="https://github.com/neelpatel6294/AuthUi/blob/master/screenshots/IMG_3151.JPG" width="20%">
+<img src="https://github.com/neelpatel6294/AuthUi/blob/master/screenshots/4.jpg" width="20%">
 
 
 **1. RAJ PATEL:** Management and Development
