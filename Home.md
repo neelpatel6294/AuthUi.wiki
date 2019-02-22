@@ -20,17 +20,17 @@
 
 **I. OVERVIEW**
 
-* 	App that helps the user get opinion for his particular subject/topic in organized way. 
+* 	App that helps the user get an opinion for his particular subject/topic in an organized way. 
 
 * 	App provides a login based on email or phone number. 
 
-* 	User will land to home page, which will display news feeds and ongoing survey carrying out based on location and interest. 
+* 	User will land to the home page, which will display news feeds and ongoing survey carrying out based on location and interest. 
 
-* 	User will have option to generate survey according to requirement i.e. voting/ rating/ survey/ like or dislike etc.
+* 	User will have the option to generate survey according to requirement i.e. voting/ rating/ survey/ like or dislike etc.
 
-* 	 In addition, option for making survey public or privately will provided. 
+* 	 In addition, option for making survey public or privately will be provided. 
 
-* 	User can see live results and can share results across the platform. User can terminate survey at any given time and obtain results. 
+* 	User can see live results and can share results across the platform. A user can terminate survey at any given time and obtain results. 
 
 **II. IDEA/ TECHNICAL PAPER:**(https://drive.google.com/open?id=10bjSFG4dgpBPiMpjCn2mZ3YIpuqB7MVC)
 
@@ -42,29 +42,29 @@ This application will be developed using MVVM architecture.
 
 * 	MVVM stands for Model-View-Viewmodel. 
 
-* 	Model–view–viewmodel is a software architectural pattern. MVVM facilitates a separation of development of the graphical user interface – be it via a markup language or GUI code – from development of the business logic or back-end logic.
+* 	Model–view–viewmodel is a software architectural pattern. MVVM facilitates separation of development of the graphical user interface – be it via a markup language or GUI code – from the development of the business logic or back-end logic.
 
-* 	It allows application to becomes simpler, overall application reliability increases up to 10 times, application code becomes shorter and maintainable
+* 	It allows an application to becomes simpler, overall application reliability increases up to 10 times, application code becomes shorter and maintainable
 
 How Does the app work?
 
 * 	Public Polling – User can create polling public.
 
-* 	Private Polling – User can create polling for particular group of users.
+* 	Private Polling – User can create polling for a particular group of users.
 	 
-* 	Add Picture – User can also attach image while creating poll.
+* 	Add Picture – User can also attach image while creating a poll.
 
-* 	Chat – User can chat for particular poll.
+* 	Chat – User can chat for a particular poll.
 
 * 	Share – User can share their polling results to any social network e.g.: Facebook.
 
 * 	User can share his polling results to Everyone or can keep it personal. 
 
-* 	User can also specify timeline for survey/polling. 
+* 	User can also specify a timeline for survey/polling. 
 
-* 	User can attach picture or can search on web for comparison, can also have option for rating and comment section in survey. 
+* 	User can attach a picture or can search on the web for comparison, can also have an option for rating and comment section in the survey. 
 
-* 	Corporates and Organizations accounts also can be provided for mass survey.
+* 	Corporates and Organizations accounts also can be provided for the mass survey.
 
 
 **SPRINT:**
@@ -115,7 +115,7 @@ How Does the app work?
 
 **Burn Down Chart:** (https://drive.google.com/open?id=1ocMg68mLnzEc_3-vNOzqL_kE9n91d3sf)
 
-**Gantt Chart: please open in microsoft excel** (https://drive.google.com/open?id=1EZKcOxL7-tls7HcCz4XtZ8elWeUxlhj3)
+**Gantt Chart: please open in Microsoft excel** (https://drive.google.com/open?id=1EZKcOxL7-tls7HcCz4XtZ8elWeUxlhj3)
 
 **Application APK:** (https://drive.google.com/open?id=1ICo9yjiZeJ_CoX7N55dELYgMsHSFm2NG)
 
